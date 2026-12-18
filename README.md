@@ -103,6 +103,7 @@ Crescer em **Dados e Inteligência Artificial**, com ênfase em **Python**, **Po
 ## 📫 Contato
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/elizabeth-oliveira2026/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bethfurg@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.instagram.com/lumi.next.tech/"><img src="https://img.shields.io/badge/LUMINEXT%20TECH-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://github.com/ElizabethCOliveira"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
